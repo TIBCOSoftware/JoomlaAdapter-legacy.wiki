@@ -6,7 +6,7 @@ Welcome to the Adapter Code for TIBCO(R) API Exchange and Joomla! Wiki.
 |---------|--------------------|
 | [2.1.0 HF-004](https://github.com/API-Exchange/JoomlaAdapter/releases/tag/v2.1.0_HF-004) | TIBCO API Exchange 2.1.0 HF-004 |
 | [2.1.0](https://github.com/API-Exchange/JoomlaAdapter/releases/tag/v2.1.0) |  TIBCO API Exchange 2.1.0 | 
-| [2.0.0 ](https://github.com/API-Exchange/JoomlaAdapter/releases/tag/v2.0.0) | TIBCO API Exchange 2.0.0 |
+| [2.0.0](https://github.com/API-Exchange/JoomlaAdapter/releases/tag/v2.0.0), [2.0.0-DOC-1](https://github.com/API-Exchange/JoomlaAdapter/releases/tag/v2.0.0-DOC-1) | TIBCO API Exchange 2.0.0 |
 
 ### Archive
 https://github.com/API-Exchange/JoomlaAdapter/releases
